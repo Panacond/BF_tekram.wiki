@@ -4,3 +4,6 @@
 И что с ним делать
 
 [go next](add%20data/text.md)
+
+* second
+* therd
